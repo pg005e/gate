@@ -1,0 +1,4 @@
+.claude/
+.env
+docs/*pdf
+/gate
